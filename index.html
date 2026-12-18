@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>La Tiendita de Bubu · Propuesta de Tomisin</title>
+  <meta name="description" content="Dos diseños para La Tiendita de Bubu. Prueba el catálogo de peluches, mira cómo llegarían los pedidos a WhatsApp y revisa la propuesta de Tomisin.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#fffaf2">
+  <link rel="icon" href="assets/bubu.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/Fraunces_700Bold.ttf" as="font" crossorigin>
+  <link rel="preload" href="assets/peluches.jpg" as="image">
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="demo.js"></script>
+</head>
+<body id="inicio" data-layout="a">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3.5 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C4 15 2 12 2 8.6A5.6 5.6 0 0 1 12 5a5.6 5.6 0 0 1 10 3.6C22 12 20 15 12 21Z"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M21.4 11.8a9.4 9.4 0 0 1-13.8 8.3l-5.1 1.4 1.4-5a9.4 9.4 0 1 1 17.5-4.7Z"/><path d="M8 12h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.6"/></symbol>
+  <symbol id="truck" viewBox="0 0 26 24"><path d="M2 17H1V6a1 1 0 0 1 1-1h13a1 1 0 0 1 1 1v11H9m7-9h5l3.5 4.5V17H23"/><circle cx="6" cy="17" r="2.6"/><circle cx="20" cy="17" r="2.6"/></symbol>
+  <symbol id="star" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M20 0C22.7 15 25 17 40 20 25 23 22.6 25 20 40 17 25 15 23 0 20 15 17 17 15 20 0Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+<div class="previewbar">
+  <div class="wrap bar">
+    <span class="credit"><svg><use href="#star"/></svg> Propuesta de Tomisin</span>
+    <div class="switch" role="group" aria-label="Cambiar diseño">
+      <button data-layout-choice="a" aria-pressed="true">Diseño A</button>
+      <button data-layout-choice="b" aria-pressed="false">Diseño B</button>
+    </div>
+    <nav aria-label="Propuesta"><a href="#planes">Ver planes</a><a href="La_Tiendita_de_Bubu_Propuesta.pdf" class="pdf" aria-label="Descargar propuesta en PDF" download><svg><use href="#download"/></svg> PDF</a></nav>
+  </div>
+</div>
+<header class="wrap nav">
+  <a href="#inicio" class="brand"><img alt="" width="42" height="42" src="assets/bubu.svg">La Tiendita de Bubu</a>
+  <div class="shipping"><svg><use href="#truck"/></svg>Envíos a todo Chile <span>·</span> Jueves y viernes</div>
+  <button class="liked" id="liked"><svg><use href="#heart"/></svg><span>Guardados</span> <b id="counter">0</b></button>
+</header>
+<main>
+  <div class="wrap">
+    <section class="hero" aria-labelledby="main-heading">
+      <div class="scene" role="img" aria-label="Un dinosaurio verde, un osito de peluche y una conejita de orejas rosadas."></div>
+      <div class="copy">
+        <h1 id="main-heading">¿Lo viste en<br> el <em>live?</em><svg class="twinkle"><use href="#star"/></svg><svg class="mini"><use href="#star"/></svg></h1>
+        <p>Elige tu peluche y pídelo por WhatsApp.</p>
+        <a class="primary" href="#peluches">Ver peluches <svg><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="catalog" id="peluches" aria-labelledby="catalog-heading">
+      <div class="intro">
+        <div>
+          <h2 id="catalog-heading">Favoritos de Bubu</h2>
+          <p id="stockline" hidden>Elige tu favorito y mira cómo llegaría el pedido por WhatsApp.</p>
+        </div>
+        <button id="all" class="inline" data-layout-choice="b">Ver catálogo <svg><use href="#arrow"/></svg></button>
+      </div>
+      <div class="filters" role="group" aria-label="Disponibilidad" hidden>
+        <button data-filter="all" aria-pressed="true">Todos</button>
+        <button data-filter="open" aria-pressed="false">Disponibles</button>
+        <button data-filter="taken" aria-pressed="false">Reservados</button>
+      </div>
+      <div class="grid" id="cards"></div>
+      <div class="note"><svg><use href="#star"/></svg> Muestra de diseño. El logo, las fotos, los precios y la disponibilidad son de ejemplo.</div>
+      <noscript><p>Consulta los dos diseños y todos los valores en la <a href="La_Tiendita_de_Bubu_Propuesta.pdf">propuesta en PDF</a>.</p></noscript>
+    </section>
+  </div>
+  <section id="planes">
+    <div class="wrap">
+      <div class="heading"><div><div class="kicker">Propuesta de Tomisin</div><h2>Planes y valores</h2></div>
+        <a class="inline" href="La_Tiendita_de_Bubu_Propuesta.pdf" download><svg><use href="#download"/></svg> Descargar propuesta</a>
+      </div>
+      <p class="lead">Como reciben todos sus pedidos por WhatsApp, les recomiendo empezar con el catálogo del diseño A.</p>
+      <div class="plans">
+        <article>
+          <h3>Catálogo con WhatsApp</h3>
+          <p class="price">$150.000 <small>CLP</small></p>
+          <p>Después del live, sus clientes pueden ver fotos, precios y tamaños. Al elegir un peluche, se abre WhatsApp con el mensaje listo para enviar.</p>
+          <button class="inline" data-layout-choice="a">Ver diseño A <svg><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <h3>Gestión de stock</h3>
+          <p class="price">$250.000 <small>CLP</small></p>
+          <p>Incluye el catálogo con WhatsApp. También pueden gestionar solicitudes y marcar cada peluche como disponible, reservado o vendido.</p>
+          <button class="inline" data-layout-choice="b">Ver diseño B <svg><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <h3>Tienda en línea</h3>
+          <p class="price"><small>Desde</small> $350.000 <small>CLP</small></p>
+          <p>Agrega un carrito de compras y pagos en línea para que sus clientes puedan comprar directamente en la web.</p>
+        </article>
+      </div>
+      <div class="details">
+        <details open><summary>Mantenimiento opcional <span>Desde $20.000 CLP al mes</span></summary><p>Puede incluir la revisión de enlaces y una actualización mensual de hasta 10 productos. El valor depende de los cambios que necesiten.</p></details>
+        <details><summary>¿Qué incluye el lanzamiento?</summary><p>Propongo cargar hasta 20 peluches, hacer una ronda de ajustes y entregar una guía de uso. El dominio, el alojamiento y otros servicios externos se cotizan por separado.</p></details>
+        <details><summary>¿Qué necesitan para la muestra gratuita?</summary><p>Puedo empezar sin compromiso con una foto y su precio. Para personalizar el catálogo, me ayudan su logo y colores, dos o tres fotos con precios y el número de WhatsApp para pedidos.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <div><h2>¿Qué diseño prefieren, A&nbsp;o&nbsp;B?</h2><p>Cuéntenme por TikTok qué presupuesto tienen en mente y vemos qué incluir. Antes de empezar, acordamos el plazo, la forma de pago y el valor final.</p></div>
+  <a href="https://tomhilinks.vercel.app/" target="_blank" rel="noopener noreferrer">Portafolio de Tomisin <svg><use href="#arrow"/></svg></a>
+</div></footer>
+<dialog id="popup" aria-labelledby="dialog-name">
+  <button class="close" aria-label="Cerrar" autofocus><svg><use href="#close"/></svg></button>
+  <div id="dialog-copy"></div>
+</dialog>
+</body>
+</html>
