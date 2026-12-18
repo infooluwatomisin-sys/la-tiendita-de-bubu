@@ -1,9 +1,11 @@
 # La Tiendita de Bubu
 
-Propuesta de Tomisin para un catálogo de peluches con pedidos por WhatsApp.
+Catálogo de peluches con buscador, filtros, favoritos, bolsa y una vista previa del pedido por WhatsApp. La tienda despacha a todo Chile los jueves y viernes.
 
-[Abrir la propuesta en PDF](La_Tiendita_de_Bubu_Propuesta.pdf)
+[Visitar la web](https://la-tiendita-de-bubu.vercel.app/) · [Abrir el catálogo](Catalogo_Bubu.pdf)
 
-La vista web permite alternar entre dos diseños, filtrar por disponibilidad, guardar peluches y probar un mensaje de pedido. La demostración usa productos de ejemplo. No envía mensajes ni procesa pagos.
+Las imágenes, los valores y el stock son ilustrativos. Los pedidos se preparan en el navegador y no se envían. Las preferencias y la bolsa se guardan en el dispositivo.
 
-El sitio es estático. Para verlo en local, sirve la carpeta con `python3 -m http.server 8000` y abre `http://localhost:8000`. Los archivos de las tipografías DM Sans y Fraunces y sus licencias están en la carpeta `assets`.
+## Desarrollo
+
+Sirve la carpeta con `python3 -m http.server 8000` y visita `http://localhost:8000`. El sitio es estático y no requiere instalación. El catálogo está definido en `tienda.js`. Los archivos de Fredoka y Nunito se distribuyen con sus respectivas licencias en `assets`.

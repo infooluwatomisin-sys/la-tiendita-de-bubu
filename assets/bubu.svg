@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 50" fill="#a64228">
-  <circle cx="10" cy="10" r="9"/><circle cx="42" cy="10" r="9"/>
-  <g fill="#ffefde"><circle cx="10" cy="10" r="5"/><circle cx="42" cy="10" r="5"/></g>
-  <rect x="4" y="4" width="44" height="44" rx="21"/>
-  <g fill="#ffefde"><circle cx="17.5" cy="23" r="2"/><circle cx="34.5" cy="23" r="2"/><ellipse cx="26" cy="33" rx="9" ry="7"/></g>
-  <path d="M22.5 30c0-3 7-3 7 0 0 2-2.3 3.5-3.5 3.5S22.5 32 22.5 30"/><path d="M26 32v4" stroke="#a64228" stroke-width="1.8" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 76" fill="#d99664" stroke="#48291f" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="3.7" d="M12 28C-9 12 18-6 27 11a41 41 0 0 1 26 0C63-6 89 12 68 28c14 32-10 40-28 40S-2 60 12 28Z"/>
+<path stroke-width="3" d="M14 20q-4-10 7-6M59 14q11-4 7 6" fill="none"/>
+<path d="M25 26q2-3 5-2m20 0q3-1 5 2" fill="none" stroke-width="2.3"/>
+<g stroke="none"><ellipse cx="40" cy="46" rx="15" ry="12" fill="#fff0d8"/>
+<g fill="#48291f"><ellipse cx="27" cy="35" rx="3.1" ry="3.9"/><ellipse cx="53" cy="35" rx="3.1" ry="3.9"/><path d="M34.5 40c0-4 11-4 11 0 0 2-4 5-5.5 5s-5.5-3-5.5-5"/></g>
+<g fill="#f98783"><ellipse cx="19" cy="43" rx="6" ry="3.5"/><ellipse cx="61" cy="43" rx="6" ry="3.5"/></g></g>
+<path stroke-width="2.2" d="M40 44v3m-6 1q4 5 6-1 2 6 6 1" fill="none"/>
+<path stroke-width="2.8" fill="#f66a89" d="M40 64c-14-10-17-6-15 4 1 9 9 3 15 0 6 3 14 9 15 0 2-10-1-14-15-4Z"/><circle cx="40" cy="66" r="4.4" stroke-width="2.6" fill="#ff9ca9"/>
 </svg>
