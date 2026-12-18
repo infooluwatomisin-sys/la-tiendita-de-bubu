@@ -50,6 +50,7 @@
       <a href="#peluches" id="shopNav">Peluches</a>
       <a href="#como-comprar">Cómo comprar</a>
       <a href="#envios">Envíos</a>
+      <a href="#para-bubu">Para Bubu</a>
     </nav>
     <div class="actions">
       <button class="circle" data-do="search" aria-label="Buscar peluches"><svg><use href="#find"/></svg></button>
@@ -101,7 +102,7 @@
     <p class="note">Fotos, precios y disponibilidad de ejemplo.</p>
     <div class="grid" id="items" aria-live="polite"></div>
   </section>
-  <noscript><p>Activa JavaScript para explorar los productos o <a href="Catalogo_Bubu.pdf">abre el catálogo en PDF</a>.</p></noscript>
+  <noscript><p class="wrap">Activa JavaScript para explorar el catálogo y preparar un pedido de ejemplo.</p><style>#para-bubu[hidden]{display:block!important}.ask-example{display:none}</style></noscript>
   <section class="guide" id="como-comprar">
     <div class="wrap split">
       <div class="lifestyle" role="img" aria-label="Tres amigos de peluche junto a la ventana"><svg><use href="#love"/></svg></div>
@@ -112,6 +113,7 @@
           <li><svg><use href="#phone"/></svg><div><h3>Prepara tu pedido</h3><p>Elige el día de despacho y revisa cómo quedará tu mensaje para WhatsApp.</p></div></li>
           <li><svg><use href="#truck"/></svg><div><h3>Coordina el envío</h3><p>Con tu comuna podemos confirmar el costo del envío y la fecha de despacho.</p></div></li>
         </ol>
+        <button class="ask-example" data-do="example">Ver un pedido de ejemplo <svg aria-hidden="true"><use href="#arrow"/></svg></button>
       </div>
     </div>
   </section>
@@ -122,12 +124,108 @@
     <details><summary>¿Cómo sé si un peluche del live sigue disponible?</summary><p>En el catálogo puedes filtrar por disponibilidad. La etiqueta «Reservado» indica que el peluche está apartado. Guardarlo en favoritos no lo reserva.</p></details>
     <details><summary>¿Se puede pagar en esta página?</summary><p>Por ahora puedes armar tu bolsa y revisar un pedido de ejemplo. Esta vista previa no envía mensajes, no reserva peluches ni procesa pagos.</p></details>
   </section>
+  <article id="para-bubu" hidden aria-labelledby="idea-title">
+    <section class="intro">
+      <div class="wrap intro-grid">
+        <div class="intro-copy">
+          <p class="kicker">Desarrollo de la tienda</p>
+          <h1 id="idea-title">Un catálogo<br><em>para Bubu</em></h1>
+          <p>Sus clientes pueden volver a ver los peluches del live, comparar tamaños y precios y preparar su pedido desde el celular.</p>
+          <div class="intro-links">
+            <a class="cta" href="#planes">Planes y valores <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="soft-link" href="#inicio">Abrir la tienda</a>
+          </div>
+        </div>
+        <div class="phones">
+          <svg class="deco deco-love" aria-hidden="true"><use href="#love"/></svg>
+          <svg class="deco deco-star" aria-hidden="true"><use href="#star"/></svg>
+          <svg class="deco deco-small" aria-hidden="true"><use href="#star"/></svg>
+          <a href="#inicio" class="screen front"><img src="assets/inicio.jpg" loading="lazy" width="505" height="1218" alt="Inicio de la tienda"></a>
+          <a href="#peluches" class="screen browse"><img src="assets/catalogo.jpg" loading="lazy" width="505" height="1194" alt="Catálogo de peluches"></a>
+        </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" stroke="none" d="M0 26C165 84 319 3 490 26s271 40 435 10 293 32 515-15V72H0Z"/></svg>
+    </section>
+    <section class="wrap prices" id="planes" aria-labelledby="plan-title">
+      <h2 id="plan-title">Planes y valores</h2>
+      <p class="lead">Como ya reciben todos sus pedidos por WhatsApp, les recomiendo empezar con el catálogo de $150.000.</p>
+      <div class="plans">
+        <article class="recommended">
+          <svg class="deco" aria-hidden="true"><use href="#star"/></svg>
+          <h3>Catálogo con WhatsApp</h3>
+          <p class="cost">$150.000 <span>CLP</span></p>
+          <p class="once">Pago único</p>
+          <p>Después del live, sus clientes ven precios y tamaños y les escriben con el peluche ya elegido. Así evitan repetir los mismos datos en cada chat.</p>
+          <a class="cta" href="#ejemplo">Ver un pedido de ejemplo <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <div class="services">
+          <article>
+            <h3>Gestión de stock</h3>
+            <strong>$250.000 CLP</strong>
+            <p>Incluye el catálogo con WhatsApp. Además, pueden gestionar solicitudes de pedido y marcar cada peluche como disponible, reservado o vendido.</p>
+          </article>
+          <article>
+            <h3>Tienda en línea</h3>
+            <strong>Desde $350.000 CLP</strong>
+            <p>Agrega un carrito de compras y pagos en línea para quienes quieran comprar directamente en la web.</p>
+          </article>
+          <article>
+            <h3>Mantenimiento opcional</h3>
+            <strong>Desde $20.000 CLP al mes</strong>
+            <p>Puede incluir la revisión de enlaces y una actualización mensual de hasta 10 productos. El valor depende de los cambios que necesiten.</p>
+          </article>
+        </div>
+      </div>
+      <div class="launch">
+        <h3>Para el lanzamiento</h3>
+        <div><p>Propongo cargar hasta 20 peluches, hacer una ronda de ajustes y entregar una guía de uso.</p>
+        <p>El dominio, el alojamiento y otros servicios externos se cotizan por separado.</p></div>
+      </div>
+    </section>
+    <section class="example-band" id="ejemplo" aria-labelledby="example-title">
+      <div class="wrap example-grid">
+        <div>
+          <p class="kicker">Ejemplo de pedido</p>
+          <h2 id="example-title">Del live a WhatsApp</h2>
+          <p>La vista previa permite preparar un mensaje de ejemplo. El envío por WhatsApp se activa con el número de la tienda.</p>
+          <p class="note">Fotos, precios y disponibilidad de ejemplo. Esta muestra no envía mensajes, no reserva productos ni procesa pagos.</p>
+          <button class="cta outline" data-view="dino">Ver Dino Pistacho <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+        <div class="conversation" aria-label="Conversación de ejemplo">
+          <div class="chat">
+            <div class="bubble customer">
+              <span class="portrait dino" role="img" aria-label="Dino Pistacho"></span>
+              <div><strong>Cliente</strong><p>Me interesa el Dino Pistacho de 25 cm a $9.990. ¿Está disponible para el despacho del jueves?</p></div>
+            </div>
+            <div class="bubble answer"><strong>La Tiendita de Bubu</strong><p>¡Sí! ¿A qué comuna lo enviamos?</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap next-steps" aria-labelledby="custom-title">
+      <div>
+        <h2 id="custom-title">Su muestra personalizada</h2>
+        <p>Puedo empezar gratis y sin compromiso con una foto y su precio. Para personalizar la muestra, pueden enviarme estos datos por TikTok.</p>
+        <ol>
+          <li>El logo y los colores de la tienda.</li>
+          <li>Dos o tres fotos de peluches con sus precios.</li>
+          <li>El número de WhatsApp que usan para pedidos.</li>
+        </ol>
+      </div>
+      <div class="finish">
+        <svg class="deco" aria-hidden="true"><use href="#love"/></svg>
+        <h2>¿Preparamos su catálogo?</h2>
+        <p>Cuéntenme por TikTok qué presupuesto tienen en mente y vemos qué incluir. Antes de empezar, acordamos el plazo, la forma de pago y el valor final.</p>
+        <a class="cta" href="#peluches">Ver el catálogo <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+  </article>
 </main>
 <footer>
   <div class="wrap">
     <div class="foot-top">
       <a class="brand" href="#inicio"><img src="assets/bubu.svg" loading="lazy" alt="" width="55" height="55"><span><small>La Tiendita de</small>Bubu</span></a>
-      <div class="foot-links"><a href="#peluches">Peluches</a><a href="#como-comprar">Cómo comprar</a><a href="#envios">Envíos</a><a href="Catalogo_Bubu.pdf" target="_blank" rel="noopener">Catálogo PDF <svg><use href="#arrow"/></svg></a></div>
+      <div class="foot-links"><a href="#peluches">Peluches</a><a href="#como-comprar">Cómo comprar</a><a href="#envios">Envíos</a><a href="#para-bubu">Propuesta para Bubu</a></div>
     </div>
     <div class="foot-bottom"><span>La Tiendita de Bubu · Pudahuel, Chile</span><span>Vista previa. Fotos, precios y disponibilidad de ejemplo.</span></div>
   </div>

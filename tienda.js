@@ -54,16 +54,22 @@ function products(){
   $('#items').innerHTML=sorted.map(card).join('');
   all('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));
 }
+let renderedURL;
 function route(){
+  renderedURL=location.href;
   if (dialog.open) dialog.close();
-  const link=location.hash || '#inicio';
+  const link=location.hash || ({'/para-bubu':'#para-bubu','/peluches':'#peluches'}[location.pathname] ?? '#inicio');
   const isShop=link==='#peluches';
-  $('#home').hidden=isShop;
+  const forBubu=['#para-bubu','#planes','#ejemplo'].includes(link);
+  $('#para-bubu').hidden=!forBubu;
+  $('#home').hidden=isShop||forBubu;
+  $('#como-comprar').hidden=forBubu;
+  $('#envios').hidden=forBubu;
   $('#shop').hidden=!isShop;
-  all('.nav nav a').forEach(a=>{if(a.hash===link)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  all('.nav nav a').forEach(a=>{if(a.hash===(forBubu?'#para-bubu':link))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(isShop){filter='all';$('#sort').value='popular';products()}
-  document.title=(isShop?'Peluches':'Inicio')+' · La Tiendita de Bubu';
-  if(link==='#envios'||link==='#como-comprar') $(link).scrollIntoView({behavior:'instant'});
+  document.title=(forBubu?'Para Bubu':isShop?'Peluches':'Inicio')+' · La Tiendita de Bubu';
+  if(['#envios','#como-comprar','#planes','#ejemplo'].includes(link)) $(link).scrollIntoView({behavior:'instant'});
   else window.scrollTo({top:0,behavior:'instant'});
 }
 function show(kind,title,html){
@@ -95,6 +101,11 @@ function product(t){
     (t.open?'<button class="cta" data-add="'+t.id+'">'+ico('bag')+(cart.get(t.id)>=10?'Ver mi bolsa':'Agregar a la bolsa')+'</button>':'<button class="cta" data-do="available">Ver peluches disponibles '+ico('arrow')+'</button>')+
     '<p class="muted">Imagen, precio y disponibilidad de ejemplo.</p>');
 }
+function example(){
+  show('example','Pedido de ejemplo',$('#ejemplo .conversation').innerHTML+
+    '<p class="muted">Esta conversación es de ejemplo. No se envían mensajes ni se reservan productos.</p>'+
+    '<button class="cta" data-view="dino">Ver Dino Pistacho '+ico('arrow')+'</button>');
+}
 function preview(){
   if(!cart.size) return bag();
   show('preview','Tu pedido','<p>Elige un día de despacho para preparar tu mensaje.</p><div class="days" role="group" aria-label="Día de despacho"><button data-day="jueves">Jueves</button><button data-day="viernes">Viernes</button></div>'+
@@ -105,7 +116,7 @@ function preview(){
 }
 function updateMessage(){
   all('[data-day]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.day===day)));
-  $('#message').textContent='Quisiera pedir estos peluches para el despacho del '+day+'.\n\n'+[...cart].map(([id,n])=>n+' × '+lookup(id).name+' ('+lookup(id).cm+' cm)').join('\n')+'\n\n¿Me confirman la disponibilidad y el valor del envío?';
+  $('#message').textContent='Quisiera pedir estos peluches para el despacho del '+day+'.\n\n'+[...cart].map(([id,n])=>n+' × '+lookup(id).name+' ('+lookup(id).cm+' cm, '+clp(lookup(id).price)+' c/u)').join('\n')+'\n\n¿Me confirman la disponibilidad y el valor del envío?';
 }
 const normalize=text=>text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 function results(){
@@ -129,10 +140,10 @@ function add(t){
 }
 document.addEventListener('click',event=>{
   const a=event.target.closest('a');
-  if(a?.hash){
+  if(a?.hash && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey){
     event.preventDefault();
     if(location.hash===a.hash)route();
-    else {history.pushState(null,'',a.hash);route()}
+    else {history.pushState(null,'','/'+a.hash);route()}
     return;
   }
   const btn=event.target.closest('button');
@@ -157,16 +168,17 @@ document.addEventListener('click',event=>{
   else if(d.do==='next'||d.do==='prev'){
     offset=(offset+(d.do==='prev'?-1:1)+toys.length)%toys.length;picks();
   }else if(d.do==='available'){
-    if(location.hash!=='#peluches')history.pushState(null,'','#peluches');
+    if(location.hash!=='#peluches')history.pushState(null,'','/#peluches');
     route();filter='open';products();
   }else if(d.do==='close')dialog.close();
-  else if(d.do)({cart:bag,saved,menu,preview,search})[d.do]();
+  else if(d.do)({cart:bag,saved,menu,preview,example,search})[d.do]();
 });
 dialog.addEventListener('click',event=>{
   const b=dialog.getBoundingClientRect();
   if(event.target===dialog&&(event.clientX<b.left||event.clientX>b.right||event.clientY<b.top||event.clientY>b.bottom))dialog.close();
 });
 $('#sort').addEventListener('change',products);
-window.addEventListener('hashchange',route);
+window.addEventListener('popstate',route);
+window.addEventListener('hashchange',()=>{if(location.href!==renderedURL)route()});
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 picks();update();route();

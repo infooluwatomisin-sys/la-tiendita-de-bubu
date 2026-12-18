@@ -2,9 +2,11 @@
 
 Catálogo de peluches con buscador, filtros, favoritos, bolsa y una vista previa del pedido por WhatsApp. La tienda despacha a todo Chile los jueves y viernes.
 
-[Visitar la web](https://la-tiendita-de-bubu.vercel.app/) · [Abrir el catálogo](Catalogo_Bubu.pdf)
+[Visitar la web](https://la-tiendita-de-bubu.vercel.app/) · [Abrir el catálogo](https://la-tiendita-de-bubu.vercel.app/#peluches) · [Para Bubu](https://la-tiendita-de-bubu.vercel.app/para-bubu)
 
 Las imágenes, los valores y el stock son ilustrativos. Los pedidos se preparan en el navegador y no se envían. Las preferencias y la bolsa se guardan en el dispositivo.
+
+La sección «Para Bubu» reúne la propuesta de desarrollo, sus precios, el alcance del lanzamiento, un ejemplo de conversación y los datos necesarios para personalizar la tienda. Es de acceso público.
 
 ## Desarrollo
 

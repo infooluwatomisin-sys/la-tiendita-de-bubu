@@ -1,7 +1,13 @@
 {
   "framework": null,
   "redirects": [
-    { "source": "/La_Tiendita_de_Bubu_Propuesta.pdf", "destination": "/Catalogo_Bubu.pdf", "permanent": false }
+    { "source": "/La_Tiendita_de_Bubu_Propuesta.pdf", "destination": "/para-bubu", "permanent": false },
+    { "source": "/Catalogo_Bubu.pdf", "destination": "/peluches", "permanent": false }
+  ],
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/para-bubu", "destination": "/index.html" },
+    { "source": "/peluches", "destination": "/index.html" }
   ],
   "headers": [
     { "source": "/(.*)", "headers": [
